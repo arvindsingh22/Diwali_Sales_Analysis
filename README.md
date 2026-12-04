@@ -7,7 +7,7 @@ To analyze the dataset and extract meaningful insights using Python.
 - Python
 - Pandas  
 - NumPy    
-- Matplotlib 
+- Matplotlib   
 - Seaborn  
       
 ## 📊 Key Steps   
